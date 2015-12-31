@@ -4,7 +4,7 @@
 its return the summation of arguments with JavaScript + operator. 
 so its not behave similar to lisps + function.
 
-+関数はいくつかの引数をとり、それらをJavaScriptの+演算子で総計算した結果を返します。
++関数はいくつかの引数をとり、それらをJavaScriptの+演算子で総和した結果を返します。
 そのため、入力に文字列や数値など複数の型が混在していた場合にはJavaScriptの解釈に委ねられます。
 
     << (print (+ 1 2 3))
