@@ -1,4 +1,4 @@
-# (print value)
+# print
 print is a function that print a value was evaluated to console.
 print is return a value of first argument.
 so it useful preview the inputted value.
