@@ -1,4 +1,4 @@
-    (print value)
+> (print value)
 
 print is a function that print a value was evaluated to console.
 print is return a value of first argument.
