@@ -13,3 +13,6 @@ print関数はひとつの引数を取り、その入力を評価してconsole.l
 
     << (print "hello!")
     >> hello!
+
+    << (print (lambda (lisy name) (print (+ "hello " name "!"))))
+    >> [function]
