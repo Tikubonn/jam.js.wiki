@@ -1,0 +1,3 @@
+> (lambda arguments body...)
+
+lambda関数は未評価変数をまとめたリストargumentsと、

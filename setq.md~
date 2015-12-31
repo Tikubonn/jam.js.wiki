@@ -1,0 +1,7 @@
+> (setq symbol value)
+
+setq
+
+    << (setq name "your name!")
+    << (print name)
+    >> your name!

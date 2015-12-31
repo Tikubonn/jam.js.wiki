@@ -1,0 +1,9 @@
+> (setf fomula value)
+
+setfは式fomulaを評価し、その場所にvalueの結果を代入します。
+
+    << (setq seq (list 1 2 3))
+    << (setf (nth seq 0) "overwrited")
+    << (print (nth seq 0))
+    >> "overwrited"
+    
