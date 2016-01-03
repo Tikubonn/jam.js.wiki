@@ -1,5 +1,8 @@
 > (defun symbol arguments body...)
 
+function defun will define a function. it get function name, argument names list and some procedures.  
+function is defined on the current scope.  
+
 defun関数は他の多くの言語の名前付き関数定義のシンタックスのように振る舞います。  
 まずは実際のコードを覗いてみたほうが理解が早いでしょう。  
 下のコードは名前を入力すると事前に用意した文章と連結しコンソールに出力する関数です。  
@@ -8,3 +11,28 @@ defun関数は他の多くの言語の名前付き関数定義のシンタック
     << (hello "your name")
     >> hello your name
 
+this will return the function then defined. so you can use quickly it.
+
+defunはsetqなどと同様に評価後に定義された関数を返します。
+
+    << ((defun hello (lisy) (print "hello"))
+    >> hello
+
+
+defined function has lexical scope.   
+so you can make the closure.  
+and another value can overwrite to closures value with use the function setf.  
+i did write example about it.  
+
+lambda同様に定義された関数はレキシカルスコープを持ちます。  
+そのため定義時のスコープを保持したクロージャの作成が可能です。  
+また、jamの値はインバージョンなので、例にもれず、setfなどを使いクロージャが持つ値を変更することができます。  
+
+    << (defun make-someone (lisy name)
+    <<   (lambda (lisy) (print name)))
+    << (setq you (make-someone "you"))
+    << (print (you))
+    >> you
+    << (setf (you) "me")
+    << (print (you))
+    >> me
