@@ -10,7 +10,7 @@ it can mix the many types value, because it is use the object of javascript arra
 	  (list "name" "jam")
 	  (list "age" 18))	
 
-# access to element.
+## access to element.
 
 **nth**, **get** and some functions can access the it elements.  
 if you accessed the undefined element, this function return the undefined value.  
@@ -19,7 +19,7 @@ if you accessed the undefined element, this function return the undefined value.
 	(nth 0 lst)
 	(nth 4 lst)
 
-# assignment to element.
+## assignment to element.
 
 function of **setf** can assign value to element, with using the function of getting.
 
