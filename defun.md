@@ -10,7 +10,7 @@ after of second arguments are procedure. those are run at time that call.
 
 ## arguments
 
-defined function with function of *lambda* has variable length arguments same as native function.  
+defined function with function of **lambda** has variable length arguments same as native function.  
 so if you want you can ignore the some arguments.  
 but, jam has not support about that get of inputted all arguments yet.  
 so that, jam cannot get the argument over argument size.  
@@ -22,7 +22,7 @@ so that, jam cannot get the argument over argument size.
 
 ## lexical scope
 
-a made function by function of *defun* has lexical scope.  
+a made function by function of **defun** has lexical scope.  
 so you can use idea of closure.
 
 	(defun person (lisy name)
