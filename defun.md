@@ -8,6 +8,18 @@ second argument is unevaluated symbol list.
 it will be used for arguments.  
 after of second arguments are procedure. those are run at time that call.  
 
+## arguments
+
+defined function with function of lambda has variable length arguments same as native function.  
+so if you want you can ignore the some arguments.  
+but, jam has not support about that get of inputted all arguments yet.  
+so that, jam cannot get the argument over argument size.  
+
+	(defun add (lisy a b c)
+	  (print (+ a b c)))
+	  
+	(add 1 2 3 4 5)
+
 ## lexical scope
 
 a made function by function of defun has lexical scope.  
