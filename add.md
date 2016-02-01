@@ -12,12 +12,13 @@
 <!--     << (print (+ "1" 2 3)) -->
 <!--     >> 123 -->
 
+<!-- # (+ ...) -->
+
 # (+ ...)
 
-+ is a function that has variable length argument.  
+\+ is a function that has variable length argument.  
 it return a value that summed arguments all by javascript + operator.  
 it can concatenate the string and some types.  
 
 	(print (+ 1 2 3))
 	(print (+ "im " 18 " years old!"))
-	
