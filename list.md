@@ -2,6 +2,7 @@
 # (list ...)
 
 **list** is a function.  
+it has variable length arguments.  
 it create a list object by all argument values.  
 it can mix the many types value, because it is use the object of javascript array.  
 
