@@ -8,6 +8,9 @@ second argument is unevaluated symbol list.
 it will be used for arguments.  
 after of second arguments are procedure. those are run at time that call.  
 
+	(defun hello (lisy name)
+	  (print (+ "hello " name)))
+
 ## arguments
 
 defined function with function of **lambda** has variable length arguments same as native function.  
