@@ -21,8 +21,11 @@ it return a evaluated argument.
 
 this example is making if.  
 
-	((syntax (lisy condition then else)
-		(if (force condition) then else)) true "then" "else")
+	(setq if2 
+	  (syntax (lisy condition then else)
+	    (if (force condition) then else)))
+		
+	(if2 true true false)
 
 ## how to evaluate a  value?
 

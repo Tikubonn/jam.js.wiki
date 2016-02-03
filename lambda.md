@@ -1,11 +1,11 @@
 
 # (lambda arguments body...)
 
-lambda is a function of making a function, and it has variable length arguments.  
+**lambda** is a function of making a function, and it has variable length arguments.  
 after called, this return a function made from inputted arguments.  
 
 this first argument is unevaluated symbols list.  
-i recommend use the function of lisy to making unevaluated symbols list, because it is most easier.  
+i recommend use the function of **lisy** to making unevaluated symbols list, because it is most easier.  
 this about is same as to many other functions that need unevaluated symbols list.  
 
 this function get processings from after the first arguments.  
@@ -17,7 +17,7 @@ made function will run it with the argument's values when called.
 
 ## about calling
 
-you can call a made function with using A, B or other functions.  
+you can call a made function with using **funcall**, **apply** or other functions.  
 and, if you want, you can call with syntax, but i not recommend it, because it readablity is low.  
 
 	(funcall 
